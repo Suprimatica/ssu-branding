@@ -10,6 +10,7 @@ Não incluir documentos internos, configurações, credenciais ou dados de clien
 
 | Arquivo | Uso sugerido |
 |---|---|
+| `logos/suprimatica-site-symbol.png` | Símbolo usado como favicon pelo site oficial `suprimatica.com.br`, 200×200, cores originais |
 | `logos/suprimatica-white.png` | Símbolo branco para fundo escuro |
 | `logos/suprimatica-dark.png` | Símbolo escuro para fundo claro |
 | `logos/suprimatica-horizontal-white.png` | Logo corporativo completo “Suprimática — Serviços Unificados”, para fundo escuro |
@@ -48,6 +49,19 @@ Valide contraste, proporção e legibilidade na prévia antes de salvar.
 Para fixar uma versão, substitua `main` pelo SHA do commit.
 
 ## Direitos
+
+### Proveniência do símbolo do site
+
+Consultado em 09/12/2026: o HTML de `https://suprimatica.com.br` referencia como
+favicon uma versão redimensionada deste arquivo público:
+
+```text
+https://static.wixstatic.com/media/751ae1_436b7d8371f040e08392f4af0970cbbf~mv2.png
+```
+
+A cópia `suprimatica-site-symbol.png` mantém os dados de imagem originais;
+somente metadados textuais PNG foram removidos. Não é o monograma SSU.
+Confira o contraste na prévia antes de usar sobre fundo escuro.
 
 A publicação permite o carregamento público das imagens, mas não concede
 licença irrestrita de uso das marcas nem implica endosso a terceiros.
