@@ -12,6 +12,7 @@ Não incluir documentos internos, configurações, credenciais ou dados de clien
 |---|---|
 | `logos/suprimatica-white.png` | Símbolo branco para fundo escuro |
 | `logos/suprimatica-dark.png` | Símbolo escuro para fundo claro |
+| `logos/suprimatica-horizontal-white.png` | Logo corporativo completo “Suprimática — Serviços Unificados”, para fundo escuro |
 | `logos/ssu-service-desk-horizontal-white.png` | Assinatura horizontal para fundo escuro |
 | `logos/ssu-service-desk-horizontal-dark.png` | Assinatura horizontal para fundo claro |
 | `logos/ssu-service-desk-stacked-white.png` | Assinatura vertical para fundo escuro |
@@ -26,6 +27,12 @@ Símbolo branco:
 
 ```text
 https://raw.githubusercontent.com/Suprimatica/ssu-branding/main/logos/suprimatica-white.png
+```
+
+Logo corporativo completo, também utilizado no portal:
+
+```text
+https://raw.githubusercontent.com/Suprimatica/ssu-branding/main/logos/suprimatica-horizontal-white.png
 ```
 
 Assinatura do Service Desk:
